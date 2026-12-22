@@ -5,7 +5,7 @@
 
 The published vehicle sales landing page is maintained in [`index.html`](./index.html).
 
-GitHub Pages URL:
+GitHub Pages URL (once the initial deployment completes):
 https://jadamariesmith.github.io/Private-Car-for-sale-by-Owner/
 
 The page includes the public listing, VIN/specification details, photo gallery,
