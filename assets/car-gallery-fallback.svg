@@ -1,0 +1,23 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="750" viewBox="0 0 1200 750" role="img" aria-labelledby="title desc">
+  <title id="title">2010 Honda Accord listing photo placeholder</title>
+  <desc id="desc">Vehicle photos are not available yet. The owner can add them using the gallery upload controls.</desc>
+  <defs>
+    <linearGradient id="bg" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0" stop-color="#171323"/>
+      <stop offset="1" stop-color="#09090f"/>
+    </linearGradient>
+    <linearGradient id="car" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0" stop-color="#c4b5fd"/>
+      <stop offset="1" stop-color="#7c3aed"/>
+    </linearGradient>
+  </defs>
+  <rect width="1200" height="750" fill="url(#bg)"/>
+  <circle cx="950" cy="140" r="220" fill="#8b5cf6" opacity=".08"/>
+  <path d="M250 438h700l-54-110c-16-32-43-53-80-61l-135-29c-27-6-52-6-79 0l-131 29c-36 8-63 29-79 61l-48 110z" fill="url(#car)" opacity=".9"/>
+  <path d="M391 322h152l10-53-114 25c-21 5-37 14-48 28zm199 0h170c-11-15-27-24-48-29l-122-26z" fill="#171323"/>
+  <path d="M225 440h750v72H225z" rx="24" fill="#a78bfa"/>
+  <circle cx="369" cy="513" r="63" fill="#0a0a0f" stroke="#c4b5fd" stroke-width="12"/>
+  <circle cx="829" cy="513" r="63" fill="#0a0a0f" stroke="#c4b5fd" stroke-width="12"/>
+  <text x="600" y="650" fill="#f4f4f5" font-family="Arial,sans-serif" font-size="32" font-weight="700" text-anchor="middle">Vehicle photos will appear here</text>
+  <text x="600" y="692" fill="#a1a1aa" font-family="Arial,sans-serif" font-size="20" text-anchor="middle">Owner: upload the listing photos in Seller Mode</text>
+</svg>

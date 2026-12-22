@@ -1,0 +1,3 @@
+User-agent: *
+Allow: /
+Sitemap: https://jadamariesmith.github.io/Private-Car-for-sale-by-Owner/sitemap.xml
